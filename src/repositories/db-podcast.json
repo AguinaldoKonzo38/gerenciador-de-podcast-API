@@ -1,0 +1,22 @@
+[
+    {
+        "podcastName": "Flow",
+        "episode": "CBUM - Flow #319",
+        "videoId": "pQSuQmUfS30",
+        "categories": [
+            "saúde",
+            "desporto",
+            "bodybuilder"
+        ]
+    },
+    {
+        "podcastName": "PodTech",
+        "episode": "#319",
+        "videoId": "pQSuQmUfS30",
+        "categories": [
+            "tecnologia",
+            "programação",
+            "curiosidade"
+        ]
+    }
+]
